@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-framer-name="Page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio layout study</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,700&family=Caveat:wght@600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="tnav" data-framer-name="Top navigation">
+  <a class="tn-logo tn-glass" href="#home" aria-label="Pradeep, back to the desk"><img src="images/nav-avatar.webp" alt="" width="38" height="38"><span>Pradeep</span></a>
+  <nav class="tn-links tn-glass" aria-label="Sections">
+    <a href="#projects"><svg class="i f" viewBox="0 0 24 24"><mask id="mkProj"><rect x="0" y="0" width="24" height="24" fill="#fff"/><path fill="#000" d="M12 13.6c-2.5-1.7-3.7-2.9-3.7-4.3a2 2 0 0 1 3.7-.9 2 2 0 0 1 3.7.9c0 1.4-1.2 2.6-3.7 4.3z"/></mask><path mask="url(#mkProj)" d="M7 3h10a2 2 0 0 1 2 2v15.6c0 .6-.7 1-1.2.6L12 17.2l-5.8 4c-.5.4-1.2 0-1.2-.6V5a2 2 0 0 1 2-2z"/></svg><span>Work</span></a>
+    <a href="#about"><svg class="i f" viewBox="0 0 24 24"><mask id="mkAbout"><rect x="0" y="0" width="24" height="24" fill="#fff"/><circle fill="#000" cx="8.9" cy="10.4" r="1.25"/><circle fill="#000" cx="15.1" cy="10.4" r="1.25"/><path fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round" d="M8 14.2c1.3 2 2.7 2.9 4 2.9s2.7-.9 4-2.9"/></mask><circle mask="url(#mkAbout)" cx="12" cy="12" r="9.2"/></svg><span>About</span></a>
+    <a href="#process"><svg class="i f" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3.3"/><circle cx="18" cy="18" r="3.3"/><path d="M6 9.5v1.5a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Process</span></a>
+    <a href="#journey"><svg class="i f" viewBox="0 0 24 24"><path d="M6 2.8c.6 0 1.1.5 1.1 1.1v.6h10c.9 0 1.4 1 .8 1.7l-2.1 2.6 2.1 2.6c.6.7.1 1.7-.8 1.7h-10v6.9a1.1 1.1 0 0 1-2.2 0V3.9c0-.6.5-1.1 1.1-1.1z"/></svg><span>Journey</span></a>
+  </nav>
+  <div class="tn-rt">
+    <a class="tn-cta" href="#" target="_blank" rel="noopener" aria-label="Resume (opens PDF)" aria-keyshortcuts="Control+Alt+R"><span>Resume</span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></i></a>
+  </div>
+</header>
+<div class="tip" id="tip">Click to open</div>
+
+<main>
+<section id="home" class="hero" data-framer-name="Hero">
+  <div class="in">
+    <h1>Hi, I’m <b>Pradeep</b></h1>
+    <p class="tag">Product Designer crafting strategic, scalable digital products</p>
+    <div class="hero-art" id="heroArt" style="aspect-ratio:1100/1007"><img class="base" alt="Illustration of my desk setup with me seen from behind at the computer" width="1100" height="1007" src="images/hero-desk.jpg"><div class="prop" tabindex="0" role="img" aria-label="Fav. Board Games" style="left:69.09%;top:24.68%;width:15.45%"><span class="glow"></span><img src="images/shelf-board-games.webp" width="340" height="232" alt=""><span class="pill">Fav. Board Games</span></div><div class="prop" tabindex="0" role="img" aria-label="Fav. Movies" style="left:17.32%;top:7.75%;width:11.91%"><span class="glow"></span><img src="images/shelf-movies.webp" width="262" height="216" alt=""><span class="pill">Fav. Movies</span></div><div class="prop" tabindex="0" role="img" aria-label="Fav. Games" style="left:67.75%;top:8.84%;width:18.42%"><span class="glow"></span><img src="images/shelf-video-games.webp" width="302" height="165" alt=""><span class="pill">Fav. Games</span></div><div class="prop" tabindex="0" role="img" aria-label="Travel & Photography" style="left:11.45%;top:26.28%;width:23.70%"><span class="glow"></span><img src="images/shelf-travel-photography.webp" width="388" height="169" alt=""><span class="pill">Travel &amp; Photography</span></div><div class="prop" tabindex="0" role="img" aria-label="Fav. Songs" style="left:41.65%;top:25.40%;width:17.00%"><span class="glow"></span><img src="images/shelf-songs.webp" width="278" height="182" alt=""><span class="pill">Fav. Songs</span></div><div class="prop" tabindex="0" role="link" aria-label="Works" data-go="experience" style="left:10.62%;top:56.24%;width:16.12%"><span class="glow"></span><img src="images/desk-works-laptop.webp" width="264" height="257" alt=""><span class="pill">Works</span></div><div class="prop" tabindex="0" role="img" aria-label="Resume" style="left:70.70%;top:65.36%;width:18.32%"><span class="glow"></span><img src="images/desk-resume.webp" width="300" height="153" alt=""><span class="pill">Resume</span></div><img class="l glowP" alt="" aria-hidden="true" width="411" height="524" style="left:28.06%;top:36.24%;width:37.62%" src="images/hero-pose-glow.webp"><img class="l pA" alt="" aria-hidden="true" width="582" height="618" style="left:31.65%;top:40.12%;width:38.79%" src="images/hero-pose-a.webp"><img class="l pB" alt="" aria-hidden="true" width="455" height="610" style="left:31.72%;top:40.24%;width:30.29%" src="images/hero-pose-b.webp"><img class="l pC" alt="" aria-hidden="true" width="569" height="404" style="left:32.34%;top:70.20%;width:37.91%" src="images/hero-pose-c.webp"><span class="aboutP">About me</span><button class="hot" type="button" aria-label="Hover or tap to see me turn around"></button></div>
+    <p class="hero-hint">Hover over different elements to interact</p>
+  </div>
+</section>
+
+<section data-framer-name="Welcome" style="padding-top:0">
+  <div class="in welcome">
+    <div>
+      <h2>Welcome to<br>my portfolio</h2>
+      <p class="sub">Showcasing a diverse range of scalable design solutions across multiple domains and user experiences.</p>
+    </div>
+    <div class="fan" aria-hidden="true"><div class="ph">Screen 1</div><div class="ph">Screen 2</div><div class="ph">Screen 3</div></div>
+  </div>
+</section>
+
+<section class="tools" data-framer-name="Tools" style="padding-top:0" aria-label="Design tools">
+  <!-- Endless loop: two identical groups, the track slides left by exactly one group, then repeats -->
+  <div class="tick"><div class="trk">
+    <div class="grp"><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div></div>
+    <div class="grp" aria-hidden="true"><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div><div class="tool" role="img" aria-label="Miro" title="Miro"></div><div class="tool" role="img" aria-label="Perplexity" title="Perplexity"></div>
+<div class="tool" role="img" aria-label="Figma" title="Figma"></div><div class="tool" role="img" aria-label="Claude Design" title="Claude Design"></div><div class="tool" role="img" aria-label="Framer" title="Framer"></div><div class="tool" role="img" aria-label="VS Code" title="VS Code"></div><div class="tool" role="img" aria-label="GitHub" title="GitHub"></div><div class="tool" role="img" aria-label="ChatGPT" title="ChatGPT"></div><div class="tool" role="img" aria-label="Adobe Illustrator" title="Adobe Illustrator"></div><div class="tool" role="img" aria-label="Affinity" title="Affinity"></div></div>
+  </div></div>
+</section>
+
+<section class="xp" id="experience" data-framer-name="Experience" style="padding-top:0">
+  <div class="in">
+    <h2>Product Designer with<br>2 years of experience</h2>
+    <p class="sub">Plus a Layer Panel Full of “Rectangle 847”, Organised by Vibes Alone</p>
+  </div>
+</section>
+
+<section id="projects" data-framer-name="Projects" style="padding-top:0">
+  <div class="in cards">
+    <a class="card" href="#" data-tip="Click to open">
+      <h3>Project one</h3>
+      <div class="stage"><div class="phone">App screen</div><div class="phone">App screen</div></div>
+      <dl class="meta"><div><dt>Brand</dt><dd>Company</dd></div><div><dt>No. of projects</dt><dd>2 projects</dd></div><div><dt>Year</dt><dd>2023–2025</dd></div><div><dt>Role</dt><dd>Your role</dd></div><div><dt>Skills</dt><dd>UX, UI, motion</dd></div></dl>
+    </a>
+    <a class="card dark" href="#" data-tip="Click to open">
+      <h3>Project two</h3>
+      <div class="stage"><span class="logo">Brand logo</span><div class="phone" style="background:rgba(255,255,255,.12);color:#aaa;border-color:#444">App screen</div></div>
+      <dl class="meta"><div><dt>Brand</dt><dd>Company</dd></div><div><dt>No. of projects</dt><dd>2 projects</dd></div><div><dt>Year</dt><dd>2022–2023</dd></div><div><dt>Role</dt><dd>Your role</dd></div><div><dt>Skills</dt><dd>Visual, UI, story</dd></div></dl>
+    </a>
+    <a class="card" href="#" data-tip="Click to open">
+      <h3>Project three</h3>
+      <div class="stage"><div class="phone">App screen</div><div class="phone">App screen</div></div>
+      <dl class="meta"><div><dt>Brand</dt><dd>Client</dd></div><div><dt>No. of projects</dt><dd>1 project</dd></div><div><dt>Year</dt><dd>2021</dd></div><div><dt>Role</dt><dd>Designer</dd></div><div><dt>Skills</dt><dd>Systems, identity</dd></div></dl>
+    </a>
+  </div>
+</section>
+
+<section class="band band-dark" id="zoom" data-framer-name="Zoom out">
+  <div class="sky" aria-hidden="true"><span class="stars" aria-hidden="true"></span><span class="stars2" aria-hidden="true"></span>
+  <span class="shoot" aria-hidden="true"></span><span class="shoot s2" aria-hidden="true"></span><span class="shoot s3" aria-hidden="true"></span></div>
+  <div class="in2">
+    <h2>Sometimes, I look at the bigger picture.</h2>
+    <p>A good product is more than one clean screen. I step back to see how a small choice spreads through the whole system, and who feels it on the other side.</p>
+  </div>
+</section>
+<section class="band band-light" id="simple" data-framer-name="Keep it simple">
+  <h2>Then I come back to the details.<span class="script">And keep things simple.</span></h2>
+  <p>Good design doesn’t ask for attention. It quietly does its job.</p>
+  <div class="mtn" aria-hidden="true"><img src="images/mountain-painting.webp" alt="" width="1920" height="765" loading="lazy" decoding="async"></div>
+</section>
+<section id="about" class="about" data-framer-name="About" style="padding-top:var(--sec)">
+  <div class="in">
+    <h2>About me</h2>
+    <div class="fanned" aria-hidden="true"><div class="ph pic"><img src="images/about-portrait-drink.webp" alt="Portrait with a drink" loading="lazy" decoding="async" style="object-position:50% 35%"></div><div class="ph pic"><img src="images/about-portrait-looking-down.webp" alt="Portrait, looking down" loading="lazy" decoding="async"></div><div class="ph pic"><img src="images/about-portrait-front.webp" alt="Portrait" loading="lazy" decoding="async"></div><div class="ph pic"><img src="images/about-portrait-reading.webp" alt="Portrait, reading a book" loading="lazy" decoding="async" style="object-position:45% 40%"></div><div class="ph pic"><img src="images/about-portrait-blazer.webp" alt="Portrait in a blazer" loading="lazy" decoding="async" style="object-position:50% 25%;transform:scale(1.1);transform-origin:50% 20%"></div></div>
+    <div class="bio">
+      <h3>Hi, I’m Pradeep.</h3>
+      <p>Product Designer from India, bringing a balance of research, interaction and visual craft to everything I create.<br class="pyr"> Every project starts with observation: watching how people work, where they hesitate, and what holds<br class="pyr"> them back. From there, my role is much like the meaning of my name, “Lamp”: to bring clarity<br class="pyr"> to what’s unclear, valuing purpose over trend and substance over decoration.</p>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="process" data-framer-name="Process" style="padding-top:0">
+  <div class="in">
+    <h2>My team never takes <span class="tm-accent">leave or breaks.</span></h2>
+    <p class="sub">From the first question to the final Figma frame, it’s all mine. The dev-ready build and the handoff are a team effort, but the final say never leaves my desk.</p>
+  </div>
+  <div class="tm-stage">
+    <div class="tm-canvas">
+      <div class="tm-dots" aria-hidden="true"></div>
+      <div class="tm-halo" aria-hidden="true"></div>
+      <svg class="tm-orbit tm-back" viewBox="0 0 1180 720" aria-hidden="true"><ellipse cx="590" cy="300" rx="470" ry="118" transform="rotate(-5 590 300)"/></svg>
+      <img class="tm-por" src="images/process-portrait.webp" alt="Pradeep" width="720" height="734">
+      <svg class="tm-orbit tm-front" viewBox="0 0 1180 720" aria-hidden="true"><path d="M 1058.2 259.0 A 470 118 -5 0 1 121.8 341.0"/></svg>
+      <ul class="tm-cards" aria-label="My team">
+      <li class="tm-card" style="--x:16.07%;--y:54.76%"><span class="tool tm-chip" role="img" aria-label="Perplexity"></span><div><b>Perplexity<span class="tm-role">Research scout</span></b><small>Reads 50 sources before chai.</small></div></li>
+      <li class="tm-card is-back" style="--x:15.20%;--y:38.43%"><span class="tool tm-chip" role="img" aria-label="Miro"></span><div><b>Miro<span class="tm-role">Research wall</span></b><small>400 sticky notes, zero desk requests.</small></div></li>
+      <li class="tm-card is-back" style="--x:49.13%;--y:25.34%"><span class="tool tm-chip" role="img" aria-label="ChatGPT"></span><div><b>ChatGPT<span class="tm-role">Thinking partner</span></b><small>Ten ideas at 2 a.m.</small></div></li>
+      <li class="tm-card" style="--x:84.80%;--y:44.90%"><span class="tool tm-chip" role="img" aria-label="Figma"></span><div><b>Figma<span class="tm-role">The canvas</span></b><small>Holds every idea, even bad ones.</small></div></li>
+      <li class="tm-card is-hero" style="--x:50.87%;--y:62.72%"><span class="tool tm-chip" role="img" aria-label="Claude Design"></span><div><b>Claude<span class="tm-role">Prototype builder</span></b><small>Fixes one pixel, no sigh.</small></div></li>
+      <li class="tm-card is-back" style="--x:83.93%;--y:28.58%"><span class="tool tm-chip" role="img" aria-label="GitHub"></span><div><b>GitHub<span class="tm-role">Handoff desk</span></b><small>Developers’ favourite delivery guy.</small></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="journey" data-framer-name="Journey" style="padding-top:0">
+  <div class="in">
+    <h2>Journey</h2>
+    <p class="sub">From the first course to the current role.</p>
+    <ul class="tl">
+          <li><div class="lg"></div><div><b>Degree or course</b><span>Institute name</span><span>City | 2017–2021</span></div></li>
+          <li><div class="lg"></div><div><b>Freelance role</b><span>Client name</span><span>2020</span></div></li>
+          <li><div class="lg"></div><div><b>Internship</b><span>Company name</span><span>City | Apr–Sep 2021</span></div></li>
+          <li><div class="lg"></div><div><b>Associate designer</b><span>Company name</span><span>City | 2022–2023</span></div></li>
+          <li><div class="lg"></div><div><b>Product designer</b><span>Company name</span><span>City | 2023–2025</span></div></li>
+        </ul>
+  </div>
+</section>
+
+<section id="beyond" class="beyond" data-framer-name="Beyond design" style="padding-top:0">
+  <div class="in">
+    <h2>Beyond design</h2>
+    <p class="sub">Off the screen I travel, take photos, game and keep a playlist for every mood. A line on how those pastimes feed back into the way you design.</p>
+    <div class="gal">
+      <div class="ph" style="aspect-ratio:1/1">Travel photo</div>
+      <div class="ph" style="aspect-ratio:25/28">Candid portrait</div>
+      <div class="ph" style="aspect-ratio:4/3">Street shot</div>
+      <div class="ph" style="aspect-ratio:8/5">Landscape</div>
+      <div class="ph" style="aspect-ratio:4/5">Photography shot</div>
+      <div class="ph" style="aspect-ratio:1/1">Gaming setup</div>
+      <div class="ph" style="aspect-ratio:2/3">Travel photo</div>
+      <div class="ph" style="aspect-ratio:10/7">Food</div>
+      <div class="ph" style="aspect-ratio:3/2">Playlist cover</div>
+      <div class="ph" style="aspect-ratio:8/7">Landscape</div>
+      <div class="ph" style="aspect-ratio:4/3">Photography shot</div>
+      <div class="ph" style="aspect-ratio:4/5">Sunset</div>
+    </div>
+  </div>
+</section>
+
+<section id="appreciations" data-framer-name="Appreciations" style="padding-top:0">
+  <div class="in">
+    <div class="stage">
+      <h2>Recognition</h2>
+      <div class="stack">
+        <div class="panel"><div class="row"><div class="ph">Award photo</div><div class="ph">Team photo</div></div></div>
+        <div class="panel"><p>Certification title goes here</p><div class="ph cert">Certificate image</div></div>
+        <div class="panel"><p>Award title goes here</p><div class="ph cert">Award image</div></div>
+        <div class="panel"><p>Second certification title goes here</p><div class="ph cert">Certificate image</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="next" class="next" data-framer-name="What's next" style="padding-top:0">
+  <div class="in">
+    <h2>What’s next</h2>
+    <p class="sub">What you are learning or exploring right now.</p>
+  </div>
+</section>
+
+<section class="end" data-framer-name="Footer">
+  <div class="in" style="padding-block:96px 72px">
+    <h2>Thank you for visiting</h2>
+    <p class="sub" style="margin-inline:auto">A small, friendly note to close the page.</p>
+    <div class="ph gift">Small image</div>
+    <div class="foot">
+      <span class="badge">FEATURED ON</span>
+      <div class="conn"><span>Let’s connect:</span><a class="sq" href="#">Ig</a><a class="sq" href="#">Be</a><a class="sq" href="#">in</a><a class="sq" href="#">@</a><span>you@example.com</span></div>
+      <a class="top" href="#home">↑ Go back to top</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
